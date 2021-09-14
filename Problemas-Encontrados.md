@@ -1,1 +1,0 @@
-Aquí se detallarán diferentes problemas que se produjeron a lo largo de la realización del proyecto.

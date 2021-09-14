@@ -1,0 +1,1 @@
+Aquí se detallarán algunos de los problemas que no se pudieron solucionar del proyecto.
