@@ -10,6 +10,6 @@ Aquí podrás acceder a las diferentes parte que te llevarán a la documentació
 
 [Algoritmos desarrollados](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/wiki/Algoritmos-desarrollados)
 
-[Problemas Encontrados](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/wiki/Problemas-Encontrados-(bugs))
+[Problemas Encontrados](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/issues)
 
 [Jira](https://gambo2907.atlassian.net/jira/software/projects/CPICB/boards/2)
