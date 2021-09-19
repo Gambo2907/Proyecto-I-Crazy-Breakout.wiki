@@ -11,4 +11,5 @@ El juego se desarrollará con las siguientes características:
 
 * Instancia.
 * Bloques de diferentes tipos: comunes, dobles, triples, internos, profundos.
-** Bloques sorpresa
+* Bloques sorpresa: los cuales puedes aumentar o disminuir la velocidad de la bola y el tamaño de la barra.
+* Comunicación mediante sockets para iniciar el juego.
