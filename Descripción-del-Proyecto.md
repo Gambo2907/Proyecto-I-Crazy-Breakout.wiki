@@ -8,3 +8,7 @@ Conforme se destruyen más bloques se suman más puntos. El color del bloque det
 obtiene.
 
 El juego se desarrollará con las siguientes características:
+
+* Instancia.
+* Bloques de diferentes tipos: comunes, dobles, triples, internos, profundos.
+** Bloques sorpresa
