@@ -1,6 +1,6 @@
 Welcome to the Proyecto-I-Crazy-Breakout wiki!
 
-Aquí podrás acceder a las diferentes parte que te llevarán a la documentación del proyecto:
+Aquí podrás acceder a las diferentes partes que te llevarán a la documentación del proyecto:
 
 [Descripción del Proyecto](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/wiki/Descripci%C3%B3n-del-Proyecto)
 
