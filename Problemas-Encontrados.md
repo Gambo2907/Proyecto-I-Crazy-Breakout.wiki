@@ -1,1 +1,1 @@
-[Problemas](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/issues)
+[Aquí podrás observar los problemas encontrados a la hora de realizar el proyecto](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/issues)
