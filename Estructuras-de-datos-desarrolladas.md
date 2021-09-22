@@ -10,4 +10,4 @@ C++ proporciona punteros inteligentes para asignar objetos, iteradores para reco
 ## Clases
 Una clase en C++ es un tipo definido por el usuario o una estructura de datos declarada con una clase de palabra clave que tiene datos y funciones como miembros cuyo acceso se rige por los tres especificadores de acceso privado, protegido o público. Por defecto, el acceso a los miembros de una clase C++ es privado.
 
-##Array 
+## Array 
