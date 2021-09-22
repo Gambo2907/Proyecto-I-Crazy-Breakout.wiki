@@ -10,4 +10,5 @@ C++ proporciona punteros inteligentes para asignar objetos, iteradores para reco
 ## Clases
 Una clase en C++ es un tipo definido por el usuario o una estructura de datos declarada con una clase de palabra clave que tiene datos y funciones como miembros cuyo acceso se rige por los tres especificadores de acceso privado, protegido o público. Por defecto, el acceso a los miembros de una clase C++ es privado.
 
-## Arrays 
+## Arrays
+Un array en C++ o en cualquier lenguaje de programación es una colección de elementos de datos similares almacenados en ubicaciones de memoria contiguas y se puede acceder a los elementos de forma aleatoria utilizando índices de una matriz. Se pueden usar para almacenar colecciones de tipos de datos primitivos como int, float, double, char, etc. de cualquier tipo en particular. Además, un array en C++ puede almacenar tipos de datos derivados como las estructuras, punteros, etc.
