@@ -17,3 +17,10 @@ Una clase en C++ es un tipo definido por el usuario o una estructura de datos de
 Un array en C++ o en cualquier lenguaje de programación es una colección de elementos de datos similares almacenados en ubicaciones de memoria contiguas y se puede acceder a los elementos de forma aleatoria utilizando índices de una matriz. Se pueden usar para almacenar colecciones de tipos de datos primitivos como int, float, double, char, etc. de cualquier tipo en particular. Además, un array en C++ puede almacenar tipos de datos derivados como las estructuras, punteros, etc.
 
 [Para más info](https://www.geeksforgeeks.org/arrays-in-c-cpp/)
+
+## Struct
+La struct define un tipo de estructura o una variable de un tipo de estructura. Un tipo de estructura es un tipo compuesto definido por el usuario. Se compone de campos o de miembros que pueden tener diferentes tipos.
+
+En C++, una estructura es la misma que una clase, salvo que sus miembros son public de forma predeterminada. En el proyecto se utilizó para la bola, el paddle y los bloques.
+
+[Para más info]{https://www.geeksforgeeks.org/structures-in-cpp/}
