@@ -23,4 +23,4 @@ La struct define un tipo de estructura o una variable de un tipo de estructura. 
 
 En C++, una estructura es la misma que una clase, salvo que sus miembros son public de forma predeterminada. En el proyecto se utilizó para la bola, el paddle y los bloques.
 
-[Para más info]{https://www.geeksforgeeks.org/structures-in-cpp/}
+[Para más info](https://www.geeksforgeeks.org/structures-in-cpp/)
