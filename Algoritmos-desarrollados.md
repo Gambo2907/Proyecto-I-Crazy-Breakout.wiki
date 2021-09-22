@@ -1,1 +1,5 @@
-Aquí se describirán los algoritmos desarrollados en el proyecto.
+## Cliente y Servidor
+
+## Menú
+
+## Ventana del Juego
