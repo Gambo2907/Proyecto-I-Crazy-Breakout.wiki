@@ -2,4 +2,4 @@
 
 ## Menú
 
-## Ventana del Juego
+## Juego
