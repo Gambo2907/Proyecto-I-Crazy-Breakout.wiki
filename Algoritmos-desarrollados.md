@@ -1,5 +1,5 @@
 ## Cliente y Servidor
 
-## Menú
+## Ventana de inicio
 
 ## Juego
