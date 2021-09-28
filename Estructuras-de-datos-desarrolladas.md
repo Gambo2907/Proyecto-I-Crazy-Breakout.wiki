@@ -3,7 +3,8 @@
 
 ## Clases
 Las clases se utilizan en el proyecto para crear toda la lógica del juego en sí, por ejemplo se creó una clase Breakdown donde en esta se crea el escenario del juego, se inicializan los objetos del juego, se crean los niveles, etc. Tal y como se muestra en la siguiente captura.
-
+![Clases](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/blob/main/Im%C3%A1genes/Captura%20de%20pantalla%20de%202021-09-27%2020-58-02.png)
+![Clases2](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/blob/main/Im%C3%A1genes/Captura%20de%20pantalla%20de%202021-09-27%2020-58-58.png)
 ## Arrays
 
 
