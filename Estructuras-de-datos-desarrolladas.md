@@ -2,7 +2,7 @@
 
 
 ## Clases
-
+Las clases se utilizan en el proyecto para crear toda la lógica del juego en sí, por ejemplo se creó una clase Breakdown donde en esta se crea el escenario del juego, se inicializan los objetos del juego, se crean los niveles, etc. Tal y como se muestra en la siguiente captura.
 
 ## Arrays
 
