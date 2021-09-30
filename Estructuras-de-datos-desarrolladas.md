@@ -11,3 +11,5 @@ En el proyecto la struct se utiliza para parametrizar los objetos que se utiliza
 
 ## Enum
 En el proyecto el enum se utiliza para conocer el estado del display de juego, para así poder moverse entre las diferentes ventanas que tiene el juego, como se puede ver en la captura de código a continuación.
+![Enum1](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/blob/main/Im%C3%A1genes/Captura%20de%20pantalla%20de%202021-09-29%2023-25-02.png)
+![Enum2](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/blob/main/Im%C3%A1genes/Captura%20de%20pantalla%20de%202021-09-29%2023-25-41.png)
