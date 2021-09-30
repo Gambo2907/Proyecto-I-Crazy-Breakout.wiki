@@ -1,1 +1,1 @@
-Aquí se mostrarán los diagramas de clases del proyecto
+![Diagrama de clases](https://github.com/Gambo2907/Proyecto-I-Crazy-Breakout/blob/main/Im%C3%A1genes/Proyecto-I-Crazy-Breakout%20.png)
